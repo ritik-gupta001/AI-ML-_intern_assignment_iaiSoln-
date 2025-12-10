@@ -2,6 +2,14 @@
 
 A powerful RAG-based Question Answering system that extracts and analyzes text, tables, and images from PDF documents using advanced AI techniques.
 
+# Demo
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/953330c5-7c37-4c2f-984f-103b01656f6b" />
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/445b0cb9-784e-44c8-9a7f-930e64b9ce6d" />
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/9aa8a2d1-1a15-48a8-87d0-4e34b383a04b" />
+
+
+
+
 ## Features
 
 - **Multi-Modal Extraction**: Extracts text, tables, and images from PDFs
