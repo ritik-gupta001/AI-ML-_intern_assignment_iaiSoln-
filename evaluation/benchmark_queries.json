@@ -1,0 +1,59 @@
+{
+  "benchmark_queries": [
+    {
+      "id": 1,
+      "question": "What is the main focus of the document?",
+      "type": "text",
+      "expected_elements": ["summary", "overview", "main topic"]
+    },
+    {
+      "id": 2,
+      "question": "What are the key statistics or numbers mentioned in the document?",
+      "type": "text",
+      "expected_elements": ["numbers", "statistics", "data"]
+    },
+    {
+      "id": 3,
+      "question": "Can you show me any tables from the document?",
+      "type": "table",
+      "expected_elements": ["table", "data", "rows", "columns"]
+    },
+    {
+      "id": 4,
+      "question": "What information is presented in tabular format?",
+      "type": "table",
+      "expected_elements": ["table", "structured data"]
+    },
+    {
+      "id": 5,
+      "question": "Are there any charts or figures? What do they show?",
+      "type": "image",
+      "expected_elements": ["image", "chart", "figure", "visualization"]
+    },
+    {
+      "id": 6,
+      "question": "Summarize the key findings from page 1",
+      "type": "text",
+      "expected_elements": ["page 1", "summary", "findings"]
+    },
+    {
+      "id": 7,
+      "question": "Compare the data across different sections",
+      "type": "multi-modal",
+      "expected_elements": ["comparison", "multiple sections"]
+    },
+    {
+      "id": 8,
+      "question": "What trends are visible in the data?",
+      "type": "multi-modal",
+      "expected_elements": ["trends", "patterns", "analysis"]
+    }
+  ],
+  "evaluation_criteria": {
+    "accuracy": "Does the answer correctly represent information from the document?",
+    "faithfulness": "Is the answer grounded in the retrieved context?",
+    "completeness": "Does the answer address all parts of the question?",
+    "citation": "Are sources properly attributed with page numbers?",
+    "multi_modal": "Does the system retrieve and use information from different modalities?"
+  }
+}
